@@ -1,0 +1,11 @@
+Initial model evaluation on a stratified 20% holdout test split.
+This is a baseline, not a validated production model.
+
+              precision    recall  f1-score   support
+
+        Fail       0.61      0.53      0.57        72
+        Pass       0.81      0.86      0.83       168
+
+    accuracy                           0.76       240
+   macro avg       0.71      0.69      0.70       240
+weighted avg       0.75      0.76      0.75       240

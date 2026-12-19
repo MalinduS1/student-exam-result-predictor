@@ -1,0 +1,29 @@
+{
+  "records_after_deduplication": 1200,
+  "train_records": 960,
+  "test_records": 240,
+  "accuracy": 0.7583333333333333,
+  "fail_precision": 0.6129032258064516,
+  "fail_recall": 0.5277777777777778,
+  "fail_f1": 0.5671641791044776,
+  "fail_roc_auc": 0.806712962962963,
+  "confusion_matrix_labels": [
+    "Actual Fail",
+    "Actual Pass"
+  ],
+  "confusion_matrix": [
+    [
+      38,
+      34
+    ],
+    [
+      24,
+      144
+    ]
+  ],
+  "sklearn_version": "1.8.0",
+  "target_mapping": {
+    "Fail": 0,
+    "Pass": 1
+  }
+}
